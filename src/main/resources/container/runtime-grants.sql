@@ -48,3 +48,5 @@ GRANT UPDATE(id) ON cmms_sandbox.organization TO 'cmms_runtime'@'%';
 GRANT UPDATE(response_json,response_status,etag) ON cmms_sandbox.idempotency_record TO 'cmms_runtime'@'%';
 GRANT UPDATE(role) ON cmms_sandbox.membership TO 'cmms_runtime'@'%';
 GRANT UPDATE(token_hash) ON cmms_sandbox.app_session TO 'cmms_runtime'@'%';
+
+GRANT SELECT,INSERT,UPDATE ON cmms_sandbox.demo_bootstrap TO 'cmms_demo'@'%';
